@@ -1,12 +1,46 @@
-h1 {
-    color: #27aedb;
-    text-align: center;
-    }
-    
-
-button{
-    color: #27aedb;
-    text-align: center;
-    justify-content: center;
-    align-items: center;
+/* h1 {
+  color: #27aedb;
+  text-align: center;
 }
+
+button {
+  color: #27aedb;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+} */
+
+
+
+#heading {
+  text-align: center;
+}
+
+#skill-input {
+  padding: 10px;
+  margin: 10px;
+}
+
+#skill-add-btn {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px;
+  margin: 8px;
+  background: #eee;
+  color: black;
+  cursor: pointer;
+  width: 200px;
+}
+
+li:hover {
+  background: #ccc;
+}
+
