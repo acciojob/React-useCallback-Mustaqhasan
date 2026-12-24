@@ -4,7 +4,7 @@ import "../styles/App.css";
 import SkillList from "./SkillList";
 
 const UseCallbackComp = () => {
-  const [skills, setSkills] = useState([]);
+  const [skills, setSkills] = useState(["HTML", "CSS", "JavaScript", "React"]);
   const [input, setInput] = useState("");
 
   const addSkill = useCallback(() => {
